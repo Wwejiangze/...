@@ -1,0 +1,1 @@
+cargo run --bin bulk_download_futures -- 20260401 5
